@@ -1,0 +1,19 @@
+[2026-06-22 17:10:39,568] INFO: Sample mentors populated in SQLite.
+[2026-06-22 17:10:39,571] INFO: Database initialized successfully at startup.
+[2026-06-22 17:10:39,913] INFO: Database initialized successfully at startup.
+[2026-06-22 17:11:22,410] INFO: Intern registered: NIdhika Saktawat (nidhikasaktawat2000@gmail.com)
+[2026-06-22 17:12:41,336] INFO: Accessed Advanced Python Demonstration page from client.
+[2026-06-22 17:41:13,337] INFO: Database initialized successfully at startup.
+[2026-06-22 17:41:14,007] INFO: Database initialized successfully at startup.
+[2026-06-22 17:42:50,851] ERROR: Failed registration attempt: duplicate email 'nidhikasaktawat2000@gmail.com'
+[2026-06-22 17:43:41,658] ERROR: Error saving intern: database is locked
+[2026-06-22 17:44:46,245] ERROR: Error saving intern: database is locked
+[2026-06-22 17:50:15,043] INFO: Database initialized successfully at startup.
+[2026-06-22 17:50:15,594] INFO: Database initialized successfully at startup.
+[2026-06-22 17:50:42,168] INFO: Accessed Advanced Python Demonstration page from client.
+[2026-06-22 17:51:17,678] INFO: Accessed Advanced Python Demonstration page from client.
+[2026-06-22 17:52:14,644] INFO: Intern registered: Deepti suryavanshi (Deeptisuryavanshi@gmail.com)
+[2026-06-22 17:52:56,655] INFO: Attendance recorded for intern ID 2 on 2026-06-19: Present
+[2026-06-22 17:53:07,518] INFO: Attendance recorded for intern ID 1 on 2026-06-19: Present
+[2026-06-22 17:53:15,464] INFO: Attendance recorded for intern ID 2 on 2026-06-22: Present
+[2026-06-22 17:53:20,792] INFO: Attendance recorded for intern ID 1 on 2026-06-22: Present
